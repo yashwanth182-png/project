@@ -16,4 +16,4 @@ Python, Pandas, Google Colab
 - `Night_owl.ipynb` - Full analysis + CFO Memo + Dashboard
 
 ##  Author
-Yashwanth - Aspiring Data Analyst
+Yashwanth B S - Aspiring Data Analyst
